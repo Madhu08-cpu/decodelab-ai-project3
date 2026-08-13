@@ -46,4 +46,4 @@ ranked_recommendations = df.sort_values(by='match_score', ascending=False)
 print("\n--- TOP MATCHED JOB ROLES ---")
 for index, row in ranked_recommendations.iterrows():
     percentage = round(row['match_score'] * 100, 2)
-    print(f"👉 {row['role']} (Match Confidence: {percentage}%)")
+    print(f" {row['role']} (Match Confidence: {percentage}%)")
