@@ -1,3 +1,4 @@
+<img width="615" height="446" alt="project3" src="https://github.com/user-attachments/assets/01580f88-a599-498e-81f9-11ab33688377" />
 # Project 3: AI Recommendation Engine
 
 ##  Overview
